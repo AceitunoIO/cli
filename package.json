@@ -2,6 +2,14 @@
   "name": "aceituno",
   "version": "0.1.0",
   "description": "Forward webhooks received by Aceituno to your local server.",
+  "license": "MIT",
+  "homepage": "https://aceituno.io/docs/develop-locally",
+  "keywords": [
+    "webhooks",
+    "localhost",
+    "cli",
+    "aceituno"
+  ],
   "type": "module",
   "bin": {
     "aceituno": "bin/aceituno.js"
@@ -15,6 +23,5 @@
   },
   "scripts": {
     "test": "node --test"
-  },
-  "private": true
+  }
 }
