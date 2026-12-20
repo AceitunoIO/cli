@@ -1,0 +1,20 @@
+{
+  "name": "aceituno",
+  "version": "0.1.0",
+  "description": "Forward webhooks received by Aceituno to your local server.",
+  "type": "module",
+  "bin": {
+    "aceituno": "bin/aceituno.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "private": true
+}
