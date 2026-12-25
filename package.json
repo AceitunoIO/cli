@@ -4,6 +4,10 @@
   "description": "Forward webhooks received by Aceituno to your local server.",
   "license": "MIT",
   "homepage": "https://aceituno.io/docs/develop-locally",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AceitunoIO/cli.git"
+  },
   "keywords": [
     "webhooks",
     "localhost",
