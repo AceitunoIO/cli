@@ -1,6 +1,6 @@
 {
   "name": "aceituno",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Forward webhooks received by Aceituno to your local server.",
   "license": "MIT",
   "homepage": "https://aceituno.io/docs/develop-locally",
